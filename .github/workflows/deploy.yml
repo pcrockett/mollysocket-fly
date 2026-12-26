@@ -18,7 +18,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
-    - uses: pcrockett/setup-fly@7855c90d1d881d4027ceec773515f149c5555cf6 # v0.1.11
+    - uses: pcrockett/setup-fly@68d56a4ba6792461e52f6d0d74502b0dd709c8e4 # v0.1.12
     - name: flyctl deploy
       env:
         MOLLYSOCKET_VERSION: ${{ vars.MOLLYSOCKET_VERSION || 'latest' }}
